@@ -11,7 +11,7 @@ We use the hotel bookings dataset to build two kinds of models:
 
 ## Files
 
-- `Project_Starter.ipynb`: starter notebook (written to run in Google Colab)
+- `Hotel_Booking_Project.ipynb`: project notebook (written to run in Google Colab)
 - `data/hotels.csv`: dataset (about 119k bookings, 32 columns)
 
 ## Running the notebook
