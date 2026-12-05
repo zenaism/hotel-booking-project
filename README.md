@@ -1,6 +1,6 @@
 # Hotel Booking Project
 
-Group project for CSE 434/534 (Machine Learning).
+Group project for CSE 432/532 (Machine Learning).
 
 We use the hotel bookings dataset to build two kinds of models:
 
